@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,11 +8,14 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body class="dark-theme">
     <!-- Background glow elements -->
     <div class="glow-bg">
@@ -20,13 +24,13 @@
     </div>
 
     <div class="container">
-        <!-- Sidebar Navigation -->
+        <!-- Sidebar  -->
         <aside class="sidebar">
             <div class="logo">
                 <i class="fa-solid fa-wand-magic-sparkles brand-icon"></i>
                 <span class="logo-text">Stellar</span>
             </div>
-            
+
             <nav class="nav-menu">
                 <a href="#" class="nav-item active" id="nav-dashboard">
                     <i class="fa-solid fa-chart-pie"></i>
@@ -96,8 +100,10 @@
                     </div>
                     <div class="progress-ring-container">
                         <svg class="progress-ring" width="120" height="120">
-                            <circle class="progress-ring__circle-bg" stroke="rgba(255,255,255,0.05)" stroke-width="8" fill="transparent" r="50" cx="60" cy="60"/>
-                            <circle class="progress-ring__circle" stroke="url(#gradient)" stroke-width="8" fill="transparent" r="50" cx="60" cy="60"/>
+                            <circle class="progress-ring__circle-bg" stroke="rgba(255,255,255,0.05)" stroke-width="8"
+                                fill="transparent" r="50" cx="60" cy="60" />
+                            <circle class="progress-ring__circle" stroke="url(#gradient)" stroke-width="8"
+                                fill="transparent" r="50" cx="60" cy="60" />
                             <defs>
                                 <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
                                     <stop offset="0%" stop-color="#ff7eb3" />
@@ -131,7 +137,8 @@
                         <h3>Quick Notes</h3>
                         <i class="fa-solid fa-pen-to-square icon-accent"></i>
                     </div>
-                    <textarea id="notes-textarea" placeholder="Jot down your thoughts... Automatically saved."></textarea>
+                    <textarea id="notes-textarea"
+                        placeholder="Jot down your thoughts... Automatically saved."></textarea>
                     <div class="notes-status" id="notes-save-status">Saved draft</div>
                 </div>
             </div>
@@ -140,4 +147,5 @@
 
     <script src="app.js"></script>
 </body>
+
 </html>
