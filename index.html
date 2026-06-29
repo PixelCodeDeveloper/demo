@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Dashboard - Minimalist Productivity Hub</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Background glow elements -->
+    <div class="glow-bg">
+        <div class="glow-sphere sphere-1"></div>
+        <div class="glow-sphere sphere-2"></div>
+    </div>
+
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-wand-magic-sparkles brand-icon"></i>
+                <span class="logo-text">Stellar</span>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" id="nav-dashboard">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item" id="nav-tasks">
+                    <i class="fa-solid fa-check-double"></i>
+                    <span>Tasks</span>
+                </a>
+                <a href="#" class="nav-item" id="nav-notes">
+                    <i class="fa-solid fa-note-sticky"></i>
+                    <span>Quick Notes</span>
+                </a>
+            </nav>
+
+            <div class="theme-toggle-container">
+                <button id="theme-toggle-btn" class="theme-btn">
+                    <i class="fa-solid fa-moon"></i>
+                    <span class="theme-text">Dark Mode</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="welcome-section">
+                    <h1 id="greeting">Good morning, Guest</h1>
+                    <p class="subtitle">Here's what is happening today.</p>
+                </div>
+                <div class="time-widget">
+                    <div id="live-time" class="time">00:00:00</div>
+                    <div id="live-date" class="date">Monday, June 29</div>
+                </div>
+            </header>
+
+            <!-- Grid Content -->
+            <div class="dashboard-grid">
+                <!-- Status/Weather Panel -->
+                <div class="card glass-card weather-card">
+                    <div class="card-header">
+                        <h3>Status Overview</h3>
+                        <i class="fa-solid fa-cloud-sun icon-accent"></i>
+                    </div>
+                    <div class="weather-content">
+                        <div class="temp-val">72°F</div>
+                        <div class="weather-desc">Clear sky & perfect breeze</div>
+                        <div class="metrics">
+                            <div class="metric">
+                                <span class="metric-label">Humidity</span>
+                                <span class="metric-val">45%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Wind</span>
+                                <span class="metric-val">8 mph</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Task Counter -->
+                <div class="card glass-card counter-card">
+                    <div class="card-header">
+                        <h3>Productivity Score</h3>
+                        <i class="fa-solid fa-bolt icon-accent"></i>
+                    </div>
+                    <div class="progress-ring-container">
+                        <svg class="progress-ring" width="120" height="120">
+                            <circle class="progress-ring__circle-bg" stroke="rgba(255,255,255,0.05)" stroke-width="8" fill="transparent" r="50" cx="60" cy="60"/>
+                            <circle class="progress-ring__circle" stroke="url(#gradient)" stroke-width="8" fill="transparent" r="50" cx="60" cy="60"/>
+                            <defs>
+                                <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#ff7eb3" />
+                                    <stop offset="100%" stop-color="#ff758c" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="progress-label" id="progress-percentage">0%</div>
+                    </div>
+                    <p class="counter-summary" id="task-summary-text">No tasks completed yet today.</p>
+                </div>
+
+                <!-- Dynamic Tasks App -->
+                <div class="card glass-card tasks-panel">
+                    <div class="card-header">
+                        <h3>Tasks for Today</h3>
+                        <span class="badge" id="task-count">0</span>
+                    </div>
+                    <div class="task-input-container">
+                        <input type="text" id="new-task-input" placeholder="Add a new task...">
+                        <button id="add-task-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <ul class="task-list" id="task-list">
+                        <!-- Task items added dynamically -->
+                    </ul>
+                </div>
+
+                <!-- Dynamic Notes App -->
+                <div class="card glass-card notes-panel">
+                    <div class="card-header">
+                        <h3>Quick Notes</h3>
+                        <i class="fa-solid fa-pen-to-square icon-accent"></i>
+                    </div>
+                    <textarea id="notes-textarea" placeholder="Jot down your thoughts... Automatically saved."></textarea>
+                    <div class="notes-status" id="notes-save-status">Saved draft</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
